@@ -77,13 +77,7 @@ test('Given projects HTML, When rendered, Then it contains current project facts
     'Release candidate',
     'A Pi package that generates independent, read-only candidate solutions and selects the strongest with a fine-grained logprob verifier.',
     'TypeScript',
-    'Pi',
-    'Trade Bot',
-    'Algorithmic trading, on Telegram',
-    'Private project',
-    'A trading bot with a Telegram interface',
-    'Python',
-    'Telegram API'
+    'Pi'
   ]) {
     assert.ok(html.includes(fact), `projects should contain ${fact}`)
   }
@@ -92,7 +86,7 @@ test('Given projects HTML, When rendered, Then it contains current project facts
   assert.match(html, /<a\b[^>]*\bhref="https:\/\/github\.com\/andrasat\/pi-llm-self-verify"[^>]*>/, 'projects should link to pi-llm-self-verify')
 
   const body = html.replace(/<head[\s\S]*?<\/head>/, '')
-  for (const marker of ['Selected Works', 'andrasat.com', 'aoc']) {
+  for (const marker of ['Selected Works', 'andrasat.com', 'aoc', 'Trade Bot']) {
     assert.ok(!body.includes(marker), `projects should exclude ${marker}`)
   }
 })
