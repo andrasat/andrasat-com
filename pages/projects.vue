@@ -37,14 +37,6 @@ const projects = [
     description: 'A Pi package that generates independent, read-only candidate solutions and selects the strongest with a fine-grained logprob verifier.',
     link: 'https://github.com/andrasat/pi-llm-self-verify',
     stack: ['TypeScript', 'Pi']
-  },
-  {
-    name: 'Trade Bot',
-    tagline: 'Algorithmic trading, on Telegram',
-    status: 'Private project',
-    description: 'A trading bot with a Telegram interface — market data ingestion, strategy execution, and backtesting.',
-    link: null,
-    stack: ['Python', 'Telegram API']
   }
 ] as const
 </script>
