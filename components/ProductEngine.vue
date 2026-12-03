@@ -52,7 +52,7 @@ onMounted(async () => {
       screen: new THREE.MeshBasicMaterial({ map: screenTexture, toneMapped: false })
     }
     const routes = [
-      { label: 'Projects', detail: 'Yifa · English interview practice', href: '/projects', y: 236 },
+      { label: 'Projects', detail: 'Projects & experiments', href: '/projects', y: 236 },
       { label: 'Experience', detail: '2017 — now', href: '/experiences', y: 392 }
     ]
     let hovered: (typeof routes)[number] | undefined
@@ -366,7 +366,7 @@ onMounted(async () => {
           Now working remotely at <TextLink href="https://jitera.com/">Jitera</TextLink> as Senior Full Stack Developer.
         </p>
         <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
-          <NuxtLink to="/projects" class="inline-flex min-h-11 items-center text-accent-ink underline decoration-current decoration-1 underline-offset-4 transition-[text-decoration-thickness] duration-150 ease-out hover:decoration-2 hover:underline-offset-2">Explore Yifa →</NuxtLink>
+          <NuxtLink to="/projects" class="inline-flex min-h-11 items-center text-accent-ink underline decoration-current decoration-1 underline-offset-4 transition-[text-decoration-thickness] duration-150 ease-out hover:decoration-2 hover:underline-offset-2">Explore projects →</NuxtLink>
           <NuxtLink to="/experiences" class="inline-flex min-h-11 items-center text-accent-ink underline decoration-current decoration-1 underline-offset-4 transition-[text-decoration-thickness] duration-150 ease-out hover:decoration-2 hover:underline-offset-2">View experience →</NuxtLink>
         </div>
       </div>
