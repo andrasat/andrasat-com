@@ -55,7 +55,7 @@ test('Given the homepage hero, When its canvas is unavailable, Then project and 
   const { response, html } = await getPage('/')
   assert.equal(response.status, 200)
   assert.match(html, /<canvas\b[^>]*aria-hidden="true"/, 'hero should have a decorative canvas layer')
-  assert.match(html, /<a\b[^>]*href="\/projects"[^>]*>Explore Yifa/, 'hero should retain an HTML project link')
+  assert.match(html, /<a\b[^>]*href="\/projects"[^>]*>Explore projects/, 'hero should retain an HTML project link')
   assert.match(html, /<a\b[^>]*href="\/experiences"[^>]*>View experience/, 'hero should retain an HTML experience link')
 })
 
@@ -65,13 +65,6 @@ test('Given projects HTML, When rendered, Then it contains current project facts
 
   for (const fact of [
     'Projects',
-    'Yifa',
-    'English interview practice for international work',
-    'In development',
-    'An Android app for rehearsing English interview answers about your real experience. Answer by speaking or typing, get one specific improvement, retry, and compare. Built first for Indonesian adults applying for remote and overseas software roles.',
-    'Kotlin',
-    'Android',
-    'FastAPI',
     'pi-llm-self-verify',
     'Independent solution selection for Pi',
     'Release candidate',
@@ -82,11 +75,10 @@ test('Given projects HTML, When rendered, Then it contains current project facts
     assert.ok(html.includes(fact), `projects should contain ${fact}`)
   }
 
-  assert.match(html, /<a\b[^>]*\bhref="https:\/\/yifa\.id"[^>]*>/, 'projects should link to yifa.id')
   assert.match(html, /<a\b[^>]*\bhref="https:\/\/github\.com\/andrasat\/pi-llm-self-verify"[^>]*>/, 'projects should link to pi-llm-self-verify')
 
   const body = html.replace(/<head[\s\S]*?<\/head>/, '')
-  for (const marker of ['Selected Works', 'andrasat.com', 'aoc', 'Trade Bot']) {
+  for (const marker of ['Selected Works', 'andrasat.com', 'aoc', 'Trade Bot', 'Yifa', 'yifa.id']) {
     assert.ok(!body.includes(marker), `projects should exclude ${marker}`)
   }
 })

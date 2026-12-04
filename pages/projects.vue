@@ -23,14 +23,6 @@ useHead({
 
 const projects = [
   {
-    name: 'Yifa',
-    tagline: 'English interview practice for international work',
-    status: 'In development',
-    description: 'An Android app for rehearsing English interview answers about your real experience. Answer by speaking or typing, get one specific improvement, retry, and compare. Built first for Indonesian adults applying for remote and overseas software roles.',
-    link: 'https://yifa.id',
-    stack: ['Kotlin', 'Android', 'FastAPI']
-  },
-  {
     name: 'pi-llm-self-verify',
     tagline: 'Independent solution selection for Pi',
     status: 'Release candidate',

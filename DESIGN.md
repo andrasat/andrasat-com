@@ -18,7 +18,7 @@ themes: system, light, dark
 - Use an asymmetric, left-anchored composition with a strong opening statement and compact proof rail.
 - Put current role and links near the introduction.
 - Present skills as a concise capability index, never an icon wall.
-- Present projects and experiments as evidence rows. Keep Yifa prominent and use only factual content.
+- Present projects and experiments as evidence rows. Use only factual content.
 - Present experience as readable chronology, with dates aligned as metadata.
 - Keep contact visible at the end of the primary flow.
 - Use rules and whitespace to separate evidence groups. Do not repeat card grids.
