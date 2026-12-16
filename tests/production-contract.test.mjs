@@ -9,7 +9,7 @@ async function getPage(path) {
 }
 
 test('Given retained portfolio routes, When fetched, Then they return 200', async () => {
-  for (const path of ['/', '/projects', '/experiences']) {
+  for (const path of ['/', '/projects', '/experiences', '/now']) {
     const { response } = await getPage(path)
     assert.equal(response.status, 200, `${path} should remain available`)
   }
@@ -38,9 +38,10 @@ test('Given homepage HTML, When rendered, Then introduction is complete immediat
     'Building products from 0 to 1.',
     'Now working remotely at',
     'Jitera',
-    'Senior Full Stack Developer',
-    'I am a software engineer with',
-    'experience in crafting robust web applications.',
+    'Forward Deployed / AI Engineer',
+    'Senior Full-Stack Engineer',
+    'I am a full-stack engineer with',
+    'experience in TypeScript, Go and Python',
     'What I work with'
   ]) {
     assert.ok(html.includes(marker), `homepage should contain ${marker}`)
@@ -97,7 +98,7 @@ test('Given experiences HTML, When rendered, Then companies appear in current-to
 })
 
 test('Given retained production HTML, When rendered, Then excluded design markers are absent', async () => {
-  for (const path of ['/', '/projects', '/experiences']) {
+  for (const path of ['/', '/projects', '/experiences', '/now']) {
     const { response, html } = await getPage(path)
     assert.equal(response.status, 200)
     for (const marker of ['Merriweather', 'Red Hat', 'mockup-', 'font-mono', 'contact.init', '// andrasat']) {

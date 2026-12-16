@@ -24,6 +24,23 @@ Vue components use `<script setup lang="ts">` and Nuxt auto-imports where applic
 - Keep credentials, SSH keys, secret environment values, and private project details out of logs, patches, and public content. Do not infer permission to publish or deploy from a request to edit code.
 - A push to `main` triggers semantic release and production deployment. Running release, SSH, deployment, or nginx migration commands requires authorization for that action. Do not edit generated `.nuxt/` or `.output/` files.
 
+## Delegation and model routing
+
+The primary agent is the orchestrator. Reserve its context for understanding requirements, planning, resolving ambiguity, integration decisions, and final verification. Delegate broad reading and implementation to cheaper-model subagents configured in [.opencode/opencode.jsonc](.opencode/opencode.jsonc):
+
+- `explore` uses `opencode-go/hy4-flash#high` for read-only discovery, symbol lookup, and mapping.
+- `general` uses `opencode-go/claude-haiku-5-5#high` for bounded implementation, test updates, and code review.
+
+Default workflow for features and fixes:
+
+1. Read only what is needed on the primary thread to define the change and its acceptance checks.
+2. Send broad codebase discovery to `explore`.
+3. Split implementation into tasks with disjoint file ownership. Run `general` subagents in parallel for independent tasks. Give each subagent the goal, exact files or areas, constraints, acceptance checks, and the expected return format.
+4. Review the combined diff with a fresh `general` subagent.
+5. Fix findings, run the relevant validation commands on the primary thread, inspect the final diff, and report what ran.
+
+Keep trivial single-file edits on the primary thread when delegation overhead exceeds the saving. Never delegate release, deployment, credential, or destructive actions.
+
 ## Validation and completion
 
 Use Bun as documented in [README.md](README.md) and CI. Install with `bun install` only when dependencies are needed. Existing scripts are:

@@ -5,6 +5,7 @@ const navItems = [
   { label: 'About', to: '/' },
   { label: 'Projects', to: '/projects' },
   { label: 'Experience', to: '/experiences' },
+  { label: 'Now', to: '/now' },
   { label: 'Contact', to: '#contact' }
 ] as const
 </script>

@@ -8,11 +8,11 @@ useSeoMeta({
   ogDescription: 'Projects and experiments by Andra Satria — from full-stack apps to systems programming.',
   ogType: 'website',
   ogUrl: `${SITE_URL}/projects`,
-  ogImage: `${SITE_URL}/og-image.png`,
+  ogImage: `${SITE_URL}/og-projects.png`,
   twitterCard: 'summary_large_image',
   twitterTitle: 'Projects — Andra Satria',
   twitterDescription: 'Projects and experiments by Andra Satria — from full-stack apps to systems programming.',
-  twitterImage: `${SITE_URL}/og-image.png`
+  twitterImage: `${SITE_URL}/og-projects.png`
 })
 
 useHead({
