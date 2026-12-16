@@ -355,7 +355,7 @@ onMounted(async () => {
 
     <div class="pointer-events-none relative mx-auto grid min-h-[calc(100svh-5.25rem)] w-full max-w-[76rem] content-start px-4 pb-10 pt-20 md:grid-cols-[minmax(0,0.9fr)_minmax(22rem,1.1fr)] md:px-6 md:pt-24">
       <div class="pointer-events-auto min-w-0">
-        <p class="text-xs font-semibold text-accent-ink">Senior Full Stack Developer</p>
+        <p class="text-xs font-semibold text-accent-ink">Forward Deployed / AI Engineer</p>
         <h1 class="mt-4 text-[clamp(2.5rem,7vw,5.75rem)] font-semibold leading-[0.98] tracking-[-0.03em] text-ink text-balance">
           Andra Satria.
         </h1>
@@ -363,7 +363,7 @@ onMounted(async () => {
           Building products from 0 to 1.
         </p>
         <p class="mt-6 max-w-[48ch] text-[clamp(0.9375rem,1.4vw,1.0625rem)] leading-[1.8] text-muted text-pretty">
-          Now working remotely at <TextLink href="https://jitera.com/">Jitera</TextLink> as Senior Full Stack Developer.
+          Now working remotely at <TextLink href="https://jitera.com/">Jitera</TextLink> as Senior Full-Stack Engineer.
         </p>
         <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
           <NuxtLink to="/projects" class="inline-flex min-h-11 items-center text-accent-ink underline decoration-current decoration-1 underline-offset-4 transition-[text-decoration-thickness] duration-150 ease-out hover:decoration-2 hover:underline-offset-2">Explore projects →</NuxtLink>

@@ -2,17 +2,17 @@
 const SITE_URL = 'https://andrasat.com'
 
 useSeoMeta({
-  title: 'Andra Satria — Senior Full Stack Developer',
-  ogTitle: 'Andra Satria — Senior Full Stack Developer',
-  description: 'Andra Satria — Senior Full Stack Developer building products from 0 to 1. Currently working remotely at Jitera.',
-  ogDescription: 'Andra Satria — Senior Full Stack Developer building products from 0 to 1. Currently working remotely at Jitera.',
+  title: 'Andra Satria — Forward Deployed / AI Engineer',
+  ogTitle: 'Andra Satria — Forward Deployed / AI Engineer',
+  description: 'Andra Satria — Forward Deployed / AI Engineer. Full-stack engineer working AI-native, building LLM products at Jitera.',
+  ogDescription: 'Andra Satria — Forward Deployed / AI Engineer. Full-stack engineer working AI-native, building LLM products at Jitera.',
   ogType: 'website',
   ogUrl: `${SITE_URL}/`,
-  ogImage: `${SITE_URL}/og-image.png`,
+  ogImage: `${SITE_URL}/og-home.png`,
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Andra Satria — Senior Full Stack Developer',
-  twitterDescription: 'Andra Satria — Senior Full Stack Developer building products from 0 to 1. Currently working remotely at Jitera.',
-  twitterImage: `${SITE_URL}/og-image.png`
+  twitterTitle: 'Andra Satria — Forward Deployed / AI Engineer',
+  twitterDescription: 'Andra Satria — Forward Deployed / AI Engineer. Full-stack engineer working AI-native, building LLM products at Jitera.',
+  twitterImage: `${SITE_URL}/og-home.png`
 })
 
 useHead({
@@ -27,7 +27,7 @@ useHead({
         '@type': 'Person',
         name: 'Andra Satria',
         url: `${SITE_URL}/`,
-        jobTitle: 'Senior Full Stack Developer',
+        jobTitle: 'Senior Full-Stack Engineer',
         worksFor: {
           '@type': 'Organization',
           name: 'Jitera',
@@ -47,9 +47,10 @@ const START_DEV_WORK = new Date('2017-07-01T00:00:00.000+07:00')
 const yoe = Math.floor((Date.now() - START_DEV_WORK.getTime()) / (1000 * 3600 * 24 * 365))
 
 const skillCategories = [
-  { id: 'languages', name: 'Languages', skills: ['TypeScript', 'JavaScript', 'Go', 'Rust'] },
-  { id: 'frameworks-tools', name: 'Frameworks & Tools', skills: ['Next.js', 'React', 'Node.js', 'NestJS', 'Nuxt.js', 'Docker', 'Kubernetes'] },
-  { id: 'cloud-db', name: 'Cloud & DB', skills: ['GCP', 'PostgreSQL', 'MySQL', 'MongoDB', 'AWS'] }
+  { id: 'ai-llm', name: 'AI & LLM', skills: ['Claude Code', 'Codex CLI', 'MCP', 'Mastra', 'Vertex AI', 'LiteLLM', 'Langfuse', 'LLM evals'] },
+  { id: 'frontend-mobile', name: 'Frontend & Mobile', skills: ['React', 'Next.js', 'React Native', 'SSR', 'Core Web Vitals'] },
+  { id: 'backend-data', name: 'Backend & Data', skills: ['Node.js', 'NestJS', 'Express', 'GraphQL', 'REST APIs', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis'] },
+  { id: 'cloud-devops', name: 'Cloud & DevOps', skills: ['AWS', 'GCP', 'Terraform', 'Docker', 'Kubernetes', 'GitHub Actions', 'Drone CI', 'Sentry'] }
 ] as const
 </script>
 
@@ -67,7 +68,7 @@ const skillCategories = [
 
         <aside class="grid min-w-0 gap-4 border-t border-rule pt-4" aria-label="Experience summary">
           <p class="max-w-[66ch] text-[clamp(0.9375rem,1.4vw,1.0625rem)] leading-[1.8] text-muted text-pretty">
-            I am a software engineer with <strong class="font-semibold text-ink">{{ yoe }}+ years</strong> of experience in crafting robust web applications.
+            I am a full-stack engineer with <strong class="font-semibold text-ink">{{ yoe }}+ years</strong> of experience in TypeScript, Go and Python, now working AI-native: I own client delivery end to end while orchestrating Claude Code and Codex CLI agents.
           </p>
         </aside>
       </section>
@@ -78,12 +79,12 @@ const skillCategories = [
             What I work with
           </h2>
           <p class="text-[clamp(0.9375rem,1.4vw,1.0625rem)] leading-[1.8] text-muted text-pretty">
-            I work across the full stack — typed frontends in TypeScript and React, APIs and services on Node.js and Go, deployed to the cloud.
+            I work across the full stack and the LLM layer — React and Next.js frontends, Node.js and NestJS services, LLM workflows on Vertex AI, deployed to AWS and GCP.
           </p>
         </div>
 
-        <div class="grid gap-4 md:grid-cols-3" aria-label="Capability index">
-          <section v-for="category in skillCategories" :key="category.id" class="grid gap-3 border-t border-rule pt-4" :aria-labelledby="`skill-${category.id}`">
+        <div class="grid gap-4 md:grid-cols-2" aria-label="Capability index">
+          <section v-for="category in skillCategories" :key="category.id" class="grid content-start gap-3 border-t border-rule pt-4" :aria-labelledby="`skill-${category.id}`">
             <h3 :id="`skill-${category.id}`" class="text-base font-semibold leading-snug text-ink">
               {{ category.name }}
             </h3>

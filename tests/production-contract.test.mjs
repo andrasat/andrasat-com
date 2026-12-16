@@ -38,9 +38,10 @@ test('Given homepage HTML, When rendered, Then introduction is complete immediat
     'Building products from 0 to 1.',
     'Now working remotely at',
     'Jitera',
-    'Senior Full Stack Developer',
-    'I am a software engineer with',
-    'experience in crafting robust web applications.',
+    'Forward Deployed / AI Engineer',
+    'Senior Full-Stack Engineer',
+    'I am a full-stack engineer with',
+    'experience in TypeScript, Go and Python',
     'What I work with'
   ]) {
     assert.ok(html.includes(marker), `homepage should contain ${marker}`)

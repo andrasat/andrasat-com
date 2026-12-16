@@ -1,0 +1,40 @@
+<!doctype html>
+<!--
+  Template for the static Open Graph images in public/og-*.png (1200x630).
+  Query params: title, sub, url. Regenerate with a headless browser, e.g.:
+  msedge --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=5000 \
+    --screenshot=public/og-projects.png "file:///<repo>/scripts/og-image.html?title=Projects&sub=...&url=andrasat.com/projects"
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@500;600;700&display=block">
+  <style>
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 96px;
+      background: oklch(0.985 0.003 235);
+      color: oklch(0.22 0.016 235);
+      font-family: Commissioner, sans-serif;
+    }
+    .bar { width: 96px; height: 8px; border-radius: 4px; background: oklch(0.66 0.115 220); }
+    h1 { margin: 56px 0 0; font-size: 104px; font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
+    p { margin: 32px 0 0; font-size: 40px; font-weight: 600; color: oklch(0.43 0.018 235); }
+    .url { position: absolute; left: 96px; bottom: 72px; font-size: 28px; font-weight: 500; color: oklch(0.39 0.09 220); }
+  </style>
+</head>
+<body>
+  <div class="bar"></div>
+  <h1 id="title"></h1>
+  <p id="sub"></p>
+  <div class="url" id="url"></div>
+  <script>
+    const q = new URLSearchParams(location.search)
+    for (const id of ['title', 'sub', 'url']) document.getElementById(id).textContent = q.get(id) ?? ''
+  </script>
+</body>
+</html>

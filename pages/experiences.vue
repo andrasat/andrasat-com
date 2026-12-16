@@ -4,15 +4,15 @@ const SITE_URL = 'https://andrasat.com'
 useSeoMeta({
   title: 'Experience — Andra Satria',
   ogTitle: 'Experience — Andra Satria',
-  description: 'Work history and professional journey of Andra Satria — Senior Full Stack Developer since 2017.',
-  ogDescription: 'Work history and professional journey of Andra Satria — Senior Full Stack Developer since 2017.',
+  description: 'Work history and professional journey of Andra Satria — full-stack engineer since 2017.',
+  ogDescription: 'Work history and professional journey of Andra Satria — full-stack engineer since 2017.',
   ogType: 'website',
   ogUrl: `${SITE_URL}/experiences`,
-  ogImage: `${SITE_URL}/og-image.png`,
+  ogImage: `${SITE_URL}/og-experiences.png`,
   twitterCard: 'summary_large_image',
   twitterTitle: 'Experience — Andra Satria',
-  twitterDescription: 'Work history and professional journey of Andra Satria — Senior Full Stack Developer since 2017.',
-  twitterImage: `${SITE_URL}/og-image.png`
+  twitterDescription: 'Work history and professional journey of Andra Satria — full-stack engineer since 2017.',
+  twitterImage: `${SITE_URL}/og-experiences.png`
 })
 
 useHead({
@@ -26,19 +26,19 @@ const experiences = [
     companyName: 'Jitera',
     companyShortUrl: 'jitera.com',
     companyUrl: 'https://jitera.com/',
-    role: 'Senior Full Stack Developer',
+    role: 'Senior Full-Stack Engineer',
     startDate: new Date('2024-04-05T00:00:00+07:00'),
     endDate: null,
-    description: 'Leading full-stack development initiatives, optimizing core systems, and delivering high-quality products from concept to launch.'
+    description: 'Run two client projects in parallel by orchestrating Claude Code and Codex CLI agents, owning architecture, review and delivery: lead engineer on a Japanese hotel chain booking platform (Next.js, React Native, NestJS on AWS) and an AI impact-analysis platform (Mastra, Claude and Gemini on Vertex AI). Built the team\'s AI dev setup and gave internal talks on AI-assisted development.'
   },
   {
     companyName: 'Base',
     companyShortUrl: 'base.co.id',
     companyUrl: 'https://www.base.co.id',
-    role: 'Senior Full Stack Developer',
+    role: 'Senior Full-Stack Developer',
     startDate: new Date('2019-11-01T00:00:00+07:00'),
     endDate: new Date('2024-04-05T00:00:00+07:00'),
-    description: 'Developed and maintained core e-commerce features, improved platform scalability, and mentored junior developers.'
+    description: 'Led the migration of a custom React SSR setup to Next.js (~50% lower LCP), rewrote a backend microservice in Go (~90% lower latency), tuned Kubernetes resources (~20% lower monthly infrastructure cost), and built growth features from launch through Series A.'
   },
   {
     companyName: 'Lifepal',
@@ -46,17 +46,17 @@ const experiences = [
     companyUrl: 'https://lifepal.co.id/',
     role: 'Software Engineer',
     startDate: new Date('2019-04-01T00:00:00+07:00'),
-    endDate: new Date('2019-10-01T00:00:00+07:00'),
-    description: 'Contributed to insurance platform development, focusing on frontend performance and user acquisition funnels.'
+    endDate: new Date('2019-11-01T00:00:00+07:00'),
+    description: 'Rewrote a PHP monolith into NestJS and built installment payments via a third-party gateway.'
   },
   {
     companyName: 'YouExpress',
     companyShortUrl: 'youexpress.co.id',
     companyUrl: 'https://youexpress.co.id/',
-    role: 'Full Stack Engineer',
+    role: 'Full-Stack Engineer',
     startDate: new Date('2018-06-01T00:00:00+07:00'),
     endDate: new Date('2019-04-01T00:00:00+07:00'),
-    description: 'Built logistics and shipping solutions, managing both frontend interfaces and backend APIs.'
+    description: 'Built an admin dashboard tracking packages from customs to delivery and automated AWS deploys.'
   },
   {
     companyName: 'RebelWorks',
@@ -65,7 +65,7 @@ const experiences = [
     role: 'Junior Developer',
     startDate: new Date('2017-07-01T00:00:00+07:00'),
     endDate: new Date('2018-05-01T00:00:00+07:00'),
-    description: 'Started professional journey by working on various client projects, learning modern web standards and best practices.'
+    description: 'Built an admin dashboard for a logistics client with integrated digital-locker and routing systems.'
   }
 ]
 </script>

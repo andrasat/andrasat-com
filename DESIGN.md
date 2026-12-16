@@ -1,6 +1,6 @@
 ---
 name: andrasat.com
-description: Evidence Led portfolio of Andra Satria, Senior Full Stack Developer
+description: Evidence Led portfolio of Andra Satria, Forward Deployed / AI Engineer
 direction: Evidence Led
 font: Commissioner
 fontWeights: 400, 500, 600, 700
